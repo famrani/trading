@@ -1,0 +1,42 @@
+[
+  {
+    "symbol": "CTSH",
+    "side": "SELL",
+    "datetime": "2026-12-01T19:57:00.242Z",
+    "price": 62.105,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 56,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "CTSH",
+    "side": "BUY",
+    "datetime": "2026-12-01T20:29:56.298Z",
+    "price": 62.32,
+    "shares": 481,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 57,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "CTSH",
+    "side": "SELL",
+    "datetime": "2026-12-01T20:30:31.614Z",
+    "price": 62.45,
+    "shares": 0,
+    "profit": 62.53000000000123,
+    "profitUSD": "$62.53",
+    "newCapital": 30062.530000000002,
+    "newCapitalUSD": "$30062.53",
+    "tradeIndex": 57,
+    "reason": "RULE",
+    "day": "2026-12-01"
+  }
+]

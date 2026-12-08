@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "account": "DUH673915",
+  "symbol": "SHOP",
+  "conId": 0,
+  "clientId": 41,
+  "created": 1792265663032,
+  "cash": 392000,
+  "qty": 0,
+  "cost": 0,
+  "nextId": 0,
+  "orders": {},
+  "fills": {},
+  "halt": "Disconnected: no automatic order retry. Restart to reconcile."
+}

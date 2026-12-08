@@ -1,0 +1,83 @@
+[
+  {
+    "symbol": "ORCL",
+    "side": "BUY",
+    "datetime": "2026-09-22T17:58:34.333Z",
+    "price": 149.45,
+    "shares": 200,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 51,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "ORCL",
+    "side": "SELL",
+    "datetime": "2026-09-22T17:59:10.462Z",
+    "price": 149.53,
+    "shares": 0,
+    "profit": 16.0000000000025,
+    "profitUSD": "$16.00",
+    "newCapital": 30016.000000000004,
+    "newCapitalUSD": "$30016.00",
+    "tradeIndex": 51,
+    "reason": "RULE",
+    "day": "2026-09-22"
+  },
+  {
+    "symbol": "ORCL",
+    "side": "BUY",
+    "datetime": "2026-09-22T18:05:10.460Z",
+    "price": 149.225,
+    "shares": 201,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30016.000000000004,
+    "newCapitalUSD": "$30016.00",
+    "tradeIndex": 52,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "ORCL",
+    "side": "SELL",
+    "datetime": "2026-09-22T18:05:58.611Z",
+    "price": 149.31,
+    "shares": 0,
+    "profit": 17.0850000000016,
+    "profitUSD": "$17.09",
+    "newCapital": 30033.085000000006,
+    "newCapitalUSD": "$30033.09",
+    "tradeIndex": 52,
+    "reason": "RULE",
+    "day": "2026-09-22"
+  },
+  {
+    "symbol": "ORCL",
+    "side": "BUY",
+    "datetime": "2026-09-22T19:16:18.302Z",
+    "price": 149.895,
+    "shares": 200,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30033.085000000006,
+    "newCapitalUSD": "$30033.09",
+    "tradeIndex": 53,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "ORCL",
+    "side": "SELL",
+    "datetime": "2026-09-22T19:16:42.457Z",
+    "price": 149.95,
+    "shares": 0,
+    "profit": 10.99999999999568,
+    "profitUSD": "$11.00",
+    "newCapital": 30044.085000000003,
+    "newCapitalUSD": "$30044.09",
+    "tradeIndex": 53,
+    "reason": "RULE",
+    "day": "2026-09-22"
+  }
+]

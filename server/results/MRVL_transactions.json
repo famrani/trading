@@ -1,0 +1,16 @@
+[
+  {
+    "symbol": "MRVL",
+    "side": "SELL",
+    "datetime": "2026-11-19T14:30:02.380Z",
+    "price": 150.995,
+    "shares": 0,
+    "profit": 398.3656130999998,
+    "profitUSD": "$398.37",
+    "newCapital": 20398.3656131,
+    "newCapitalUSD": "$20398.37",
+    "tradeIndex": 20,
+    "reason": "RULE",
+    "day": "2026-11-19"
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "symbol": "FTNT",
+    "side": "BUY",
+    "datetime": "2026-10-29T14:00:52.060Z",
+    "price": 136.77,
+    "shares": 219,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 2,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "FTNT",
+    "side": "SELL",
+    "datetime": "2026-10-29T14:01:19.409Z",
+    "price": 137.415,
+    "shares": 0,
+    "profit": 141.25499999999602,
+    "profitUSD": "$141.25",
+    "newCapital": 30141.254999999997,
+    "newCapitalUSD": "$30141.25",
+    "tradeIndex": 2,
+    "reason": "RULE",
+    "day": "2026-10-29"
+  }
+]

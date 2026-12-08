@@ -1,0 +1,15 @@
+[
+  {
+    "symbol": "NKE",
+    "side": "SELL",
+    "datetime": "2026-10-26T17:38:06.200Z",
+    "price": 37.555,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 0,
+    "reason": "RULE"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "symbol": "META",
+    "side": "SELL",
+    "datetime": "2026-12-04T14:31:33.794Z",
+    "price": 636.11,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 96,
+    "reason": "RULE"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "CSCO",
+  "equity": 20054.86,
+  "entryPrice": 94.8,
+  "shares": 211,
+  "tradeCounter": 22,
+  "takeAmt": 50,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_CSCO_1794939818058",
+  "params": {
+    "x": 6,
+    "y": 0,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

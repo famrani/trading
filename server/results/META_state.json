@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "META",
+  "equity": 30000,
+  "entryPrice": 643.03,
+  "shares": 46,
+  "tradeCounter": 97,
+  "takeAmt": 50,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_META_1796395305995",
+  "params": {
+    "x": 4,
+    "y": 0,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "symbol": "AMD",
+    "side": "SELL",
+    "datetime": "2026-11-19T14:30:01.270Z",
+    "price": 542.37,
+    "shares": 0,
+    "profit": 403.4800000000023,
+    "profitUSD": "$403.48",
+    "newCapital": 30403.480000000003,
+    "newCapitalUSD": "$30403.48",
+    "tradeIndex": 11,
+    "reason": "RULE",
+    "day": "2026-11-19"
+  }
+]

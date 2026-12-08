@@ -1,0 +1,70 @@
+[
+  {
+    "symbol": "SPOT",
+    "side": "SELL",
+    "datetime": "2026-10-07T15:35:05.741Z",
+    "price": 506.03,
+    "shares": 0,
+    "profit": 13.909788249996268,
+    "profitUSD": "$13.91",
+    "newCapital": 30013.909788249995,
+    "newCapitalUSD": "$30013.91",
+    "tradeIndex": 0,
+    "reason": "RULE",
+    "day": "2026-10-07"
+  },
+  {
+    "symbol": "SPOT",
+    "side": "BUY",
+    "datetime": "2026-10-07T16:19:16.154Z",
+    "price": 516.45,
+    "shares": 58,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30013.909788249995,
+    "newCapitalUSD": "$30013.91",
+    "tradeIndex": 1,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "SPOT",
+    "side": "SELL",
+    "datetime": "2026-10-07T16:19:58.603Z",
+    "price": 516.610664,
+    "shares": 0,
+    "profit": 9.318511999999828,
+    "profitUSD": "$9.32",
+    "newCapital": 30023.228300249997,
+    "newCapitalUSD": "$30023.23",
+    "tradeIndex": 1,
+    "reason": "RULE",
+    "day": "2026-10-07"
+  },
+  {
+    "symbol": "SPOT",
+    "side": "BUY",
+    "datetime": "2026-10-07T16:47:53.146Z",
+    "price": 511.7,
+    "shares": 58,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30023.228300249997,
+    "newCapitalUSD": "$30023.23",
+    "tradeIndex": 2,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "SPOT",
+    "side": "SELL",
+    "datetime": "2026-10-07T17:03:42.312Z",
+    "price": 512.0505,
+    "shares": 0,
+    "profit": 20.32900000000393,
+    "profitUSD": "$20.33",
+    "newCapital": 30043.557300250002,
+    "newCapitalUSD": "$30043.56",
+    "tradeIndex": 2,
+    "reason": "RULE",
+    "day": "2026-10-07"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "account": "U7648331",
+  "symbol": "UBER",
+  "conId": 365207014,
+  "clientId": 315,
+  "created": 1792306731349,
+  "cash": 30000,
+  "qty": 0,
+  "cost": 0,
+  "nextId": 285,
+  "orders": {},
+  "fills": {},
+  "halt": "Disconnected: no automatic order retry. Restart to reconcile."
+}

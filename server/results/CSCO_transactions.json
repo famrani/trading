@@ -1,0 +1,29 @@
+[
+  {
+    "symbol": "CSCO",
+    "side": "BUY",
+    "datetime": "2026-11-17T16:16:57.909Z",
+    "price": 94.67,
+    "shares": 211,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20000,
+    "newCapitalUSD": "$20000.00",
+    "tradeIndex": 21,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "CSCO",
+    "side": "SELL",
+    "datetime": "2026-11-17T18:19:50.179Z",
+    "price": 94.93,
+    "shares": 0,
+    "profit": 54.86000000000108,
+    "profitUSD": "$54.86",
+    "newCapital": 20054.86,
+    "newCapitalUSD": "$20054.86",
+    "tradeIndex": 21,
+    "reason": "RULE",
+    "day": "2026-11-17"
+  }
+]

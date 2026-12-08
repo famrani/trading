@@ -1,0 +1,15 @@
+[
+  {
+    "symbol": "AAPL",
+    "side": "SELL",
+    "datetime": "2026-10-05T09:34:30.176Z",
+    "price": 332.89,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20000,
+    "newCapitalUSD": "$20000.00",
+    "tradeIndex": 2,
+    "reason": "RULE"
+  }
+]

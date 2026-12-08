@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "HPE",
+  "equity": 30000,
+  "entryPrice": 54.002013,
+  "shares": 1000,
+  "tradeCounter": 19,
+  "takeAmt": 50,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_HPE_1795098210515",
+  "params": {
+    "x": 4,
+    "y": 0,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

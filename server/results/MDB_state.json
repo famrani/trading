@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "MDB",
+  "equity": 40000,
+  "entryPrice": 274.22772452658234,
+  "shares": 316,
+  "tradeCounter": 55,
+  "takeAmt": 300,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_MDB_1796326097061",
+  "params": {
+    "x": 4,
+    "y": 0,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

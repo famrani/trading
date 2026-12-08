@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "EBAY",
+  "equity": 20214.114951,
+  "entryPrice": 108.78,
+  "shares": 185,
+  "tradeCounter": 9,
+  "takeAmt": 50,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_EBAY_1796395993860",
+  "params": {
+    "x": 4,
+    "y": 0,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

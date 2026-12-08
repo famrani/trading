@@ -1,0 +1,83 @@
+[
+  {
+    "symbol": "DELL",
+    "side": "BUY",
+    "datetime": "2026-11-13T17:11:39.724Z",
+    "price": 338.09,
+    "shares": 59,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20000,
+    "newCapitalUSD": "$20000.00",
+    "tradeIndex": 1,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "DELL",
+    "side": "SELL",
+    "datetime": "2026-11-13T17:49:37.127Z",
+    "price": 340.195,
+    "shares": 0,
+    "profit": 124.19500000000107,
+    "profitUSD": "$124.20",
+    "newCapital": 20124.195,
+    "newCapitalUSD": "$20124.19",
+    "tradeIndex": 1,
+    "reason": "RULE",
+    "day": "2026-11-13"
+  },
+  {
+    "symbol": "DELL",
+    "side": "BUY",
+    "datetime": "2026-11-13T17:52:32.108Z",
+    "price": 339.045,
+    "shares": 59,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20124.195,
+    "newCapitalUSD": "$20124.19",
+    "tradeIndex": 2,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "DELL",
+    "side": "SELL",
+    "datetime": "2026-11-13T18:15:05.636Z",
+    "price": 340.335,
+    "shares": 0,
+    "profit": 76.10999999999785,
+    "profitUSD": "$76.11",
+    "newCapital": 20200.304999999997,
+    "newCapitalUSD": "$20200.30",
+    "tradeIndex": 2,
+    "reason": "RULE",
+    "day": "2026-11-13"
+  },
+  {
+    "symbol": "DELL",
+    "side": "BUY",
+    "datetime": "2026-11-13T18:16:38.493Z",
+    "price": 339.16,
+    "shares": 59,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20200.304999999997,
+    "newCapitalUSD": "$20200.30",
+    "tradeIndex": 3,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "DELL",
+    "side": "SELL",
+    "datetime": "2026-11-13T18:21:20.614Z",
+    "price": 340.37,
+    "shares": 0,
+    "profit": 71.38999999999879,
+    "profitUSD": "$71.39",
+    "newCapital": 20271.694999999996,
+    "newCapitalUSD": "$20271.69",
+    "tradeIndex": 3,
+    "reason": "RULE",
+    "day": "2026-11-13"
+  }
+]

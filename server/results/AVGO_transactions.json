@@ -1,0 +1,69 @@
+[
+  {
+    "symbol": "AVGO",
+    "side": "SELL",
+    "datetime": "2026-12-08T15:03:51.063Z",
+    "price": 309.37,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20000,
+    "newCapitalUSD": "$20000.00",
+    "tradeIndex": 45,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "AVGO",
+    "side": "BUY",
+    "datetime": "2026-12-08T15:07:27.120Z",
+    "price": 309.38,
+    "shares": 64,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20000,
+    "newCapitalUSD": "$20000.00",
+    "tradeIndex": 46,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "AVGO",
+    "side": "SELL",
+    "datetime": "2026-12-08T19:24:07.410Z",
+    "price": 309.80275,
+    "shares": 0,
+    "profit": 89.59470000000351,
+    "profitUSD": "$89.59",
+    "newCapital": 20089.594700000005,
+    "newCapitalUSD": "$20089.59",
+    "tradeIndex": 46,
+    "reason": "RULE",
+    "day": "2026-12-08"
+  },
+  {
+    "symbol": "AVGO",
+    "side": "BUY",
+    "datetime": "2026-12-08T19:32:05.341Z",
+    "price": 309.05,
+    "shares": 65,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20089.594700000005,
+    "newCapitalUSD": "$20089.59",
+    "tradeIndex": 47,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "AVGO",
+    "side": "SELL",
+    "datetime": "2026-12-08T20:12:54.050Z",
+    "price": 309.9,
+    "shares": 0,
+    "profit": 55.24999999999778,
+    "profitUSD": "$55.25",
+    "newCapital": 20144.8447,
+    "newCapitalUSD": "$20144.84",
+    "tradeIndex": 47,
+    "reason": "RULE",
+    "day": "2026-12-08"
+  }
+]

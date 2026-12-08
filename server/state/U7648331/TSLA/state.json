@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "account": "U7648331",
+  "symbol": "TSLA",
+  "conId": 76792991,
+  "clientId": 314,
+  "created": 1792306731315,
+  "cash": 30000,
+  "qty": 0,
+  "cost": 0,
+  "nextId": 270,
+  "orders": {},
+  "fills": {},
+  "halt": "Disconnected: no automatic order retry. Restart to reconcile."
+}

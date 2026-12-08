@@ -1,0 +1,2 @@
+{"at":"2026-10-17T19:34:23.042Z","kind":"ib-error","data":{"message":"connect ECONNREFUSED 127.0.0.1:7497","code":502,"req":-1}}
+{"at":"2026-10-17T19:34:23.051Z","kind":"halt","data":"Disconnected: no automatic order retry. Restart to reconcile."}

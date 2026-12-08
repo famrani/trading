@@ -1,0 +1,80 @@
+[
+  {
+    "symbol": "ARM",
+    "side": "BUY",
+    "datetime": "2026-09-03T19:27:14.636Z",
+    "price": 241.43,
+    "shares": 124,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 9,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "ARM",
+    "side": "SELL",
+    "datetime": "2026-09-03T19:28:48.741Z",
+    "price": 241.61,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 9,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "ARM",
+    "side": "BUY",
+    "datetime": "2026-09-03T19:47:40.437Z",
+    "price": 240.86,
+    "shares": 124,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 10,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "ARM",
+    "side": "SELL",
+    "datetime": "2026-09-03T19:51:58.919Z",
+    "price": 241.8443,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 10,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "ARM",
+    "side": "BUY",
+    "datetime": "2026-09-03T19:52:53.063Z",
+    "price": 241.87,
+    "shares": 124,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 11,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "ARM",
+    "side": "SELL",
+    "datetime": "2026-09-03T19:56:09.235Z",
+    "price": 241.97,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 11,
+    "reason": "RULE"
+  }
+]

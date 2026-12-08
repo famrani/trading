@@ -1,0 +1,15 @@
+[
+  {
+    "symbol": "ADSK",
+    "side": "SELL",
+    "datetime": "2026-12-07T19:02:32.161Z",
+    "price": 237.95,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 2,
+    "reason": "RULE"
+  }
+]

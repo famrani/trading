@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "INTC",
+  "equity": 10050.056499999999,
+  "entryPrice": 66.175,
+  "shares": 151,
+  "tradeCounter": 2,
+  "takeAmt": 40,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_INTC_1793374095557",
+  "params": {
+    "x": 4,
+    "y": 1,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

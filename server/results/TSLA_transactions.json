@@ -1,0 +1,16 @@
+[
+  {
+    "symbol": "TSLA",
+    "side": "SELL",
+    "datetime": "2026-12-07T20:06:42.905Z",
+    "price": 368.2905,
+    "shares": 0,
+    "profit": 53.37750000000085,
+    "profitUSD": "$53.38",
+    "newCapital": 20053.377500000002,
+    "newCapitalUSD": "$20053.38",
+    "tradeIndex": 133,
+    "reason": "RULE",
+    "day": "2026-12-07"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "NKE",
+  "equity": 30000,
+  "entryPrice": 41.356623,
+  "shares": 1100,
+  "tradeCounter": 0,
+  "takeAmt": 0,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_NKE_1793036294155",
+  "params": {
+    "x": 6,
+    "y": 1,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "symbol": "ACN",
+    "side": "BUY",
+    "datetime": "2026-12-02T15:33:14.378Z",
+    "price": 230.87,
+    "shares": 129,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 53,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "ACN",
+    "side": "SELL",
+    "datetime": "2026-12-02T15:51:15.069Z",
+    "price": 231.57,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 53,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "ACN",
+    "side": "BUY",
+    "datetime": "2026-12-02T15:54:11.275Z",
+    "price": 231.45,
+    "shares": 129,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 54,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "ACN",
+    "side": "SELL",
+    "datetime": "2026-12-02T15:59:09.174Z",
+    "price": 232.055,
+    "shares": 0,
+    "profit": 78.04500000000235,
+    "profitUSD": "$78.05",
+    "newCapital": 30078.045000000002,
+    "newCapitalUSD": "$30078.05",
+    "tradeIndex": 54,
+    "reason": "RULE",
+    "day": "2026-12-02"
+  },
+  {
+    "symbol": "ACN",
+    "side": "SELL",
+    "datetime": "2026-12-02T21:38:54.313Z",
+    "price": 235.56,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30078.045000000002,
+    "newCapitalUSD": "$30078.05",
+    "tradeIndex": 54,
+    "reason": "RULE"
+  }
+]

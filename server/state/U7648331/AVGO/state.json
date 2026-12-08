@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "account": "U7648331",
+  "symbol": "AVGO",
+  "conId": 313130367,
+  "clientId": 304,
+  "created": 1792306731262,
+  "cash": 30000,
+  "qty": 0,
+  "cost": 0,
+  "nextId": 337,
+  "orders": {},
+  "fills": {},
+  "halt": "Disconnected: no automatic order retry. Restart to reconcile."
+}

@@ -1,0 +1,7 @@
+{"at":"2026-10-17T19:47:19.395Z","kind":"clear-halt-request","data":{"previous":null}}
+{"at":"2026-10-17T19:47:19.511Z","kind":"contract","data":{"conId":195014116,"calendar":[{"start":1792416600000,"end":1792440000000},{"start":1792503000000,"end":1792526400000},{"start":1792589400000,"end":1792612800000},{"start":1792675800000,"end":1792699200000}]}}
+{"at":"2026-10-17T20:11:34.632Z","kind":"clear-halt-request","data":{"previous":null}}
+{"at":"2026-10-17T20:11:34.679Z","kind":"connected","data":{"account":"U7648331","nextValidId":1}}
+{"at":"2026-10-17T20:11:34.781Z","kind":"contract","data":{"conId":195014116,"calendar":[{"start":1792416600000,"end":1792440000000},{"start":1792503000000,"end":1792526400000},{"start":1792589400000,"end":1792612800000},{"start":1792675800000,"end":1792699200000}]}}
+{"at":"2026-10-17T20:11:34.788Z","kind":"market-data-type","data":{"type":1}}
+{"at":"2026-10-17T20:11:35.451Z","kind":"reconciliation-ready","data":{"account":"U7648331","conId":195014116,"brokerQty":0,"ledgerQty":0,"openOrderIds":[],"availableUSD":154747.94,"execute":false}}

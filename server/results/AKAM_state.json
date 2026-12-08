@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "AKAM",
+  "equity": 10000,
+  "entryPrice": 81.51,
+  "shares": 122,
+  "tradeCounter": 4,
+  "takeAmt": 40,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_AKAM_1794253446413",
+  "params": {
+    "x": 4,
+    "y": 1,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

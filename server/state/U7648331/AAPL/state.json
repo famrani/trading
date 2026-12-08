@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "account": "U7648331",
+  "symbol": "AAPL",
+  "conId": 265598,
+  "clientId": 301,
+  "created": 1792306731242,
+  "cash": 30000,
+  "qty": 0,
+  "cost": 0,
+  "nextId": 289,
+  "orders": {},
+  "fills": {},
+  "halt": "Disconnected: no automatic order retry. Restart to reconcile."
+}

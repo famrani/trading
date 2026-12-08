@@ -9,6 +9,238 @@
         "cwd": "${workspaceFolder}/server"
       },
       "problemMatcher": []
+    },
+    {
+      "label": "Bot GOOGL",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol GOOGL --multiple 1 --mode long --x 5 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 302 --resetEquity true --capital 120000 --takeAmt 300",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot TSLA",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol TSLA --multiple 1 --mode long --x 5 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 304 --resetEquity true --capital 20000 --takeAmt 50",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot AVGO",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol AVGO --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 306 --resetEquity true --capital 20000 --takeAmt 50",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot CIEN",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol CIEN --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 307 --resetEquity true --capital 20000 --takeAmt 50",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot GOOG",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol GOOG --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 308 --resetEquity true --capital 30000 --takeAmt 100",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot HPE",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol HPE --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 309 --resetEquity true --capital 30000 --takeAmt 50",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot SAP",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol SAP --multiple 1 --mode long --x 5 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 311 --resetEquity true --capital 30000 --takeAmt 50",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot ACN",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol ACN --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 313 --resetEquity true --capital 20000 --takeAmt 50",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot SHOP",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol SHOP --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 315 --resetEquity true --capital 30000 --takeAmt 500",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot CIEN",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol CIEN --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 316 --resetEquity true --capital 30000 --takeAmt 50",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot UBER",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol UBER --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 317 --resetEquity true --capital 20000 --takeAmt 50",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot IBM",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol IBM --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 321 --resetEquity true --capital 20000 --takeAmt 50",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot mdb",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol mdb --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 318 --resetEquity true --capital 40000 --takeAmt 300",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot CTSH",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol CTSH --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 319 --resetEquity true --capital 30000 --takeAmt 50",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot ACN",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol ACN --multiple 1 --mode long --x 4 --y 0 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 320 --resetEquity true --capital 30000 --takeAmt 50",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "🚀 Start Trading Bots",
+      "dependsOn": [
+        "Bot MDB",
+        "Bot GOOGL",
+        "Bot UBER",
+        "Bot TSLA",
+        "Bot ACN",
+        "Bot CIEN",
+        "Bot GOOG",
+        "Bot HPE",
+        "Bot SAP",
+        "Bot ACN",
+        "Bot AVGO",
+        "Bot SHOP",
+        "Bot CIEN",
+        "Bot CTSH",
+        "Bot IBM",
+      ],
+      "dependsOrder": "parallel",
+      "problemMatcher": []
     }
   ]
 }

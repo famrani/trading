@@ -1,0 +1,29 @@
+[
+  {
+    "symbol": "SAP",
+    "side": "BUY",
+    "datetime": "2026-11-19T14:55:17.041Z",
+    "price": 204.61,
+    "shares": 97,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20000,
+    "newCapitalUSD": "$20000.00",
+    "tradeIndex": 1,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "SAP",
+    "side": "SELL",
+    "datetime": "2026-11-19T15:01:27.710Z",
+    "price": 205.18,
+    "shares": 0,
+    "profit": 55.28999999999934,
+    "profitUSD": "$55.29",
+    "newCapital": 20055.29,
+    "newCapitalUSD": "$20055.29",
+    "tradeIndex": 1,
+    "reason": "RULE",
+    "day": "2026-11-19"
+  }
+]

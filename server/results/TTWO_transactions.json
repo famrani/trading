@@ -1,0 +1,15 @@
+[
+  {
+    "symbol": "TTWO",
+    "side": "SELL",
+    "datetime": "2026-10-21T16:05:09.228Z",
+    "price": 205.37,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 40000,
+    "newCapitalUSD": "$40000.00",
+    "tradeIndex": 0,
+    "reason": "RULE"
+  }
+]

@@ -1,0 +1,15 @@
+[
+  {
+    "symbol": "MU",
+    "side": "SELL",
+    "datetime": "2026-11-05T17:15:22.216Z",
+    "price": 693,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 7,
+    "reason": "RULE"
+  }
+]

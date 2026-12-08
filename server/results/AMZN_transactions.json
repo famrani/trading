@@ -1,0 +1,15 @@
+[
+  {
+    "symbol": "AMZN",
+    "side": "SELL",
+    "datetime": "2026-11-27T14:30:39.864Z",
+    "price": 248.72,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 65,
+    "reason": "RULE"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "ibkr-streak-long-only",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test.mts && node mock-tws-test.mts",
+    "typecheck": "tsc --noEmit",
+    "start": "node bot.mts"
+  },
+  "dependencies": {
+    "@stoqey/ib": "1.6.12"
+  },
+  "devDependencies": {
+    "@types/node": "24.0.0",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "symbol": "CRM",
+    "side": "BUY",
+    "datetime": "2026-12-03T17:00:49.155Z",
+    "price": 176.71,
+    "shares": 113,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20000,
+    "newCapitalUSD": "$20000.00",
+    "tradeIndex": 8,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "CRM",
+    "side": "SELL",
+    "datetime": "2026-12-03T18:34:48.227Z",
+    "price": 179.3397,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20000,
+    "newCapitalUSD": "$20000.00",
+    "tradeIndex": 8,
+    "reason": "RULE"
+  }
+]

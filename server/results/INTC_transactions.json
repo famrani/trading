@@ -1,0 +1,29 @@
+[
+  {
+    "symbol": "INTC",
+    "side": "BUY",
+    "datetime": "2026-10-30T15:25:03.667Z",
+    "price": 65.9685,
+    "shares": 151,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 10000,
+    "newCapitalUSD": "$10000.00",
+    "tradeIndex": 1,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "INTC",
+    "side": "SELL",
+    "datetime": "2026-10-30T15:27:30.317Z",
+    "price": 66.3,
+    "shares": 0,
+    "profit": 50.05649999999868,
+    "profitUSD": "$50.06",
+    "newCapital": 10050.056499999999,
+    "newCapitalUSD": "$10050.06",
+    "tradeIndex": 1,
+    "reason": "RULE",
+    "day": "2026-10-30"
+  }
+]

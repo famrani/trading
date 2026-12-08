@@ -1,16 +1,35 @@
-npx ts-node src/trading-bot.ts --symbol amzn --capital 50000 --multiple 1 --mode long --x 3 --y 2 --bucketMins 1 --eodClose false --txDir --account P --clientId 103 --takePct 1 --takeAmt 100 --resetEquity true
-
-npx ts-node src/trading-bot.ts --symbol nvda --capital 10000 --multiple 1 --mode long --x 4 --y 2 --bucketMins 1 --eodClose false --txDir --account P --clientId 100 --takePct 1 --takePct 0.5 --resetEquity true
-
-
-npx ts-node src/trading-bot.ts --symbol tsla --capital 10000 --multiple 1 --mode long --x 4 --y 2 --bucketMins 0.5 --eodClose false --txDir --account P --clientId 99 --takePct 1 --takePct 0.5 --resetEquity true
-
-npx ts-node src/trading-bot.ts --symbol crm --multiple 1 --mode long --x 4 --y 2 --bucketMins 0.5 --eodClose false --txDir --account P --clientId 98 --takePct 1 --takeAmt 200 --resetEquity true
-
-npx ts-node src/trading-bot.ts --symbol orcl --multiple 1 --mode long --x 4 --y 2 --bucketMins 0.5 --eodClose false --txDir --account P --clientId 97 --takeAmt 20 --resetEquity true
-
-npx ts-node src/trading-bot.ts --symbol ftnt --multiple 1 --mode long --x 4 --y 2 --bucketMins 0.5 --eodClose false --txDir --account P --clientId 97 --takeAmt 20 --resetEquity true
-
-npx ts-node src/trading-bot.ts --symbol panw --multiple 1 --mode long --x 4 --y 2 --bucketMins 0.5 --eodClose false --txDir --account P --clientId 98 --takeAmt 20 --resetEquity true --capital 10000
-
-npx ts-node src/trading-bot.ts --symbol mrvl --multiple 1 --mode long --x 4 --y 2 --bucketMins 0.5 --eodClose false --txDir --account P --clientId 100 --takeAmt 20 --resetEquity true --capital 10000
+npx ts-node src/trading-bot.ts --symbol mdb --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 352 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 20000
+npx ts-node src/trading-bot.ts --symbol NKE --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 313 --takeAmt 50 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol cien --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 344 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 20000
+npx ts-node src/trading-bot.ts --symbol ttwo --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 315 --resetEquity true --capital 20000
+npx ts-node src/trading-bot.ts --symbol MU --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 356 --takePct 0.25 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol DIS --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 317 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol ACN --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 318 --takePct 1.75 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol ORCL --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 319 --takeAmt 200 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol EBAY --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 320  --resetEquity true --pauseBuyAboveOpenPct 1 --capital 10000
+npx ts-node src/trading-bot.ts --symbol SHOP --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 321 --takePct 3.75 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol NFLX --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 322 --takePct 3.50 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol EBAY --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 323 --takeAmt 375 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol ARM --multiple 1 --mode long --x 5 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 324 --takePct 1.25 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol TSLA --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 325 --takeAmt 100 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol HPE --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 326 --takeAmt 75 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol AMZN --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 327 --takeAmt 50 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol SAP --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 328 --takePct 2.25 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol IBM --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 329 --takePct 2.00 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol AAPL --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 330 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol MSFT --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 331 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol META --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 332 --takePct 2.00 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol GOOGL --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 333 --takeAmt 100 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol GOOG --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 334 --takeAmt 25 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol AMD --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 335 --takeAmt 425 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol MRVL --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 336 --takeAmt 25 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol QQQ --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 337 --takeAmt 25 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol IVV --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 338 --takeAmt 25 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol VTI --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 339 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol SPY --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 340 --takeAmt 75 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol ACWI --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 341 --takeAmt 75 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol NVDA --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 342 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 20000
+npx ts-node src/trading-bot.ts --symbol acn --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 343 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 20000
+npx ts-node src/trading-bot.ts --symbol CRM --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --tx;Dir --account P --clientId 344 --resetEquity true --pauseBuyAboveOpenPct 1 --takeAmt 100 --capital 30000
+npx ts-node src/trading-bot.ts --symbol uber --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 345 --takeAmt 50 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000
+npx ts-node src/trading-bot.ts --symbol amzn --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir --account P --clientId 346 --takeAmt 50 --resetEquity true --pauseBuyAboveOpenPct 1 --capital 30000

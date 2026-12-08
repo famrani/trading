@@ -1,0 +1,22 @@
+{
+  "version": 16,
+  "symbol": "ORCL",
+  "equity": 30044.085000000003,
+  "entryPrice": 149.87,
+  "shares": 200,
+  "tradeCounter": 54,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_ORCL_1790105652165",
+  "params": {
+    "x": 4,
+    "y": 1,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

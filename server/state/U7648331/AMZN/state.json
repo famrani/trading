@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "account": "U7648331",
+  "symbol": "AMZN",
+  "conId": 3691937,
+  "clientId": 303,
+  "created": 1792306730961,
+  "cash": 30000,
+  "qty": 0,
+  "cost": 0,
+  "nextId": 308,
+  "orders": {},
+  "fills": {},
+  "halt": "Disconnected: no automatic order retry. Restart to reconcile."
+}

@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "FTNT",
+  "equity": 30000,
+  "entryPrice": 138.88417375,
+  "shares": 117,
+  "tradeCounter": 3,
+  "takeAmt": 50,
+  "pendingExitQty": 117,
+  "currentOcaGroup": "POS_FTNT_1795108812549",
+  "params": {
+    "x": 4,
+    "y": 0,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

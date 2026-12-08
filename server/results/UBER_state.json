@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "UBER",
+  "equity": 20217.653476,
+  "entryPrice": 66.1,
+  "shares": 305,
+  "tradeCounter": 52,
+  "takeAmt": 50,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_UBER_1796399889271",
+  "params": {
+    "x": 4,
+    "y": 0,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

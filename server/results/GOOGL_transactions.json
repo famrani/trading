@@ -1,0 +1,28 @@
+[
+  {
+    "symbol": "GOOGL",
+    "side": "BUY",
+    "datetime": "2026-12-08T17:49:14.089Z",
+    "price": 286.955,
+    "shares": 313,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 90000,
+    "newCapitalUSD": "$90000.00",
+    "tradeIndex": 31,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "GOOGL",
+    "side": "SELL",
+    "datetime": "2026-12-08T18:12:32.324Z",
+    "price": 287.215,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 90000,
+    "newCapitalUSD": "$90000.00",
+    "tradeIndex": 31,
+    "reason": "RULE"
+  }
+]

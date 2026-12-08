@@ -1,0 +1,41 @@
+[
+  {
+    "symbol": "AKAM",
+    "side": "BUY",
+    "datetime": "2026-11-09T14:59:58.137Z",
+    "price": 81.34,
+    "shares": 245,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20000,
+    "newCapitalUSD": "$20000.00",
+    "tradeIndex": 3,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "AKAM",
+    "side": "SELL",
+    "datetime": "2026-11-09T15:03:21.730Z",
+    "price": 81.73,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20000,
+    "newCapitalUSD": "$20000.00",
+    "tradeIndex": 3,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "AKAM",
+    "side": "SELL",
+    "datetime": "2026-11-09T15:38:26.565Z",
+    "price": 82.45,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20000,
+    "newCapitalUSD": "$20000.00",
+    "tradeIndex": 3,
+    "reason": "RULE"
+  }
+]

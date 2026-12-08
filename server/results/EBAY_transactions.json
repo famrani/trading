@@ -1,0 +1,43 @@
+[
+  {
+    "symbol": "EBAY",
+    "side": "SELL",
+    "datetime": "2026-12-04T14:30:01.316Z",
+    "price": 108.204973,
+    "shares": 0,
+    "profit": 128.08995099999987,
+    "profitUSD": "$128.09",
+    "newCapital": 20128.089950999998,
+    "newCapitalUSD": "$20128.09",
+    "tradeIndex": 7,
+    "reason": "RULE",
+    "day": "2026-12-04"
+  },
+  {
+    "symbol": "EBAY",
+    "side": "BUY",
+    "datetime": "2026-12-04T14:45:19.614Z",
+    "price": 108.38,
+    "shares": 185,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 20128.089950999998,
+    "newCapitalUSD": "$20128.09",
+    "tradeIndex": 8,
+    "reason": "RULE"
+  },
+  {
+    "symbol": "EBAY",
+    "side": "SELL",
+    "datetime": "2026-12-04T14:51:56.620Z",
+    "price": 108.845,
+    "shares": 0,
+    "profit": 86.02500000000063,
+    "profitUSD": "$86.03",
+    "newCapital": 20214.114951,
+    "newCapitalUSD": "$20214.11",
+    "tradeIndex": 8,
+    "reason": "RULE",
+    "day": "2026-12-04"
+  }
+]

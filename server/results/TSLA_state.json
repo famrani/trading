@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "TSLA",
+  "equity": 20053.377500000002,
+  "entryPrice": 369.76,
+  "shares": 54,
+  "tradeCounter": 134,
+  "takeAmt": 50,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_TSLA_1796675029574",
+  "params": {
+    "x": 5,
+    "y": 0,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

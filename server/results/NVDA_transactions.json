@@ -1,0 +1,15 @@
+[
+  {
+    "symbol": "NVDA",
+    "side": "SELL",
+    "datetime": "2026-11-20T20:20:05.351Z",
+    "price": 127.28,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 56,
+    "reason": "RULE"
+  }
+]

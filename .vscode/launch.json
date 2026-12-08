@@ -1,19 +1,276 @@
 {
-  "version": "0.2.0",
-  "configurations": [
+  "version": "2.0.0",
+  "tasks": [
     {
-      "type": "node",
-      "request": "launch",
-      "name": "Debug with ts-node (server)",
-      "runtimeExecutable": "npx",
-      "runtimeArgs": ["ts-node", "src/index.ts"],
-      "cwd": "${workspaceFolder}/server",
-      "env": {
-        "TS_NODE_PROJECT": "${workspaceFolder}/server/tsconfig.json"
+      "label": "gulp build",
+      "type": "shell",
+      "command": "gulp build",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
       },
-      "sourceMaps": true,
-      "console": "integratedTerminal",
-      "skipFiles": ["<node_internals>/**"]
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot AMZN",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol AMZN --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 301 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot ACN",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol ACN --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 302 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot NVDA",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol NVDA --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 303 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot ORCL",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol ORCL --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 304 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot GOOGL",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol GOOGL --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 305 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot AVGO",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol AVGO --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 306 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot NFLX",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol NFLX --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 307 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot UBER",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol UBER --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 308 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot GOOG",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol GOOG --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 309 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot IBM",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol IBM --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 310 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot TSLA",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol TSLA --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 311 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot EBAY",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol EBAY --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 312 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot SPCX",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol SPCX --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 313 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot CRM",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol CRM --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 314 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot CSCO",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol CSCO --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 315 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot NKE",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol NKE --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 316 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Bot ADSK",
+      "type": "shell",
+      "command": "npx ts-node src/trading-bot.ts --symbol ADSK --multiple 1 --mode long --x 4 --y 1 --bucketMins 0.2 --eodClose false --txDir results --account P --clientId 317 --resetEquity true --capital 400000",
+      "options": {
+        "cwd": "${workspaceFolder}/server"
+      },
+      "presentation": {
+        "panel": "dedicated",
+        "reveal": "always",
+        "clear": false
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "🚀 Start Trading Bots",
+      "dependsOn": [
+        "Bot AMZN",
+        "Bot ACN",
+        "Bot NVDA",
+        "Bot ORCL",
+        "Bot GOOGL",
+        "Bot AVGO",
+        "Bot NFLX",
+        "Bot UBER",
+        "Bot GOOG",
+        "Bot IBM",
+        "Bot TSLA",
+        "Bot EBAY",
+        "Bot SPCX",
+        "Bot CRM",
+        "Bot CSCO",
+        "Bot NKE",
+        "Bot ADSK"
+      ],
+      "dependsOrder": "parallel",
+      "problemMatcher": []
     }
   ]
 }

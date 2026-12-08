@@ -1,0 +1,23 @@
+{
+  "version": 16,
+  "symbol": "GOOG",
+  "equity": 30000,
+  "entryPrice": 287.12389445,
+  "shares": 700,
+  "tradeCounter": 24,
+  "takeAmt": 100,
+  "pendingExitQty": 0,
+  "currentOcaGroup": "POS_GOOG_1796752037180",
+  "params": {
+    "x": 4,
+    "y": 0,
+    "multiple": 1,
+    "bucketMins": 0.2,
+    "tickSize": 0.01,
+    "eodClose": false,
+    "tz": "America/New_York",
+    "allowUnprofitableRuleExit": false,
+    "orderTimeoutSec": 60,
+    "pauseBuyAboveOpenPct": 0
+  }
+}

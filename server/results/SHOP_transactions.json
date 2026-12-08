@@ -1,0 +1,15 @@
+[
+  {
+    "symbol": "SHOP",
+    "side": "SELL",
+    "datetime": "2026-12-04T14:32:37.030Z",
+    "price": 142.595,
+    "shares": 0,
+    "profit": 0,
+    "profitUSD": "$0.00",
+    "newCapital": 30000,
+    "newCapitalUSD": "$30000.00",
+    "tradeIndex": 22,
+    "reason": "RULE"
+  }
+]
